@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
   robots: { index: true, follow: true },
 }
-export const viewport: Viewport = { themeColor: "#f7f6f2" }
+export const viewport: Viewport = { themeColor: "#15201f" }
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
@@ -28,7 +28,7 @@ const structuredData = {
   ],
 }
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
-  return <html lang="en" data-theme="light"><body>
+  return <html lang="en" data-theme="dark"><body>
     <a className="skip-link" href="#main-content">Skip to content</a>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
     <Navigation />

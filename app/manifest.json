@@ -4,8 +4,8 @@
   "description": "Full-stack development and AI application portfolio of Vikhyat Agrawal.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f8f7f3",
-  "theme_color": "#f8f7f3",
+  "background_color": "#15201f",
+  "theme_color": "#15201f",
   "icons": [
     { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]

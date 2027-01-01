@@ -10,6 +10,11 @@ const links = [
   ["/experience", "Experience"], ["/credentials", "Credentials"], ["/contact", "Contact"],
 ] as const
 
+function applyTheme(dark: boolean) {
+  document.documentElement.dataset.theme = dark ? "dark" : "light"
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#15201f" : "#f8f7f3")
+}
+
 export function Brand() {
   return <Link className="brand" href="/" aria-label="Vikhyat Agrawal, home">
     <span className="brand-mark" aria-hidden="true">VA<span>.</span></span>
@@ -20,14 +25,14 @@ export function Brand() {
 export function Navigation() {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
-  const [dark, setDark] = useState(false)
+  const [dark, setDark] = useState(true)
   const menuButton = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     let saved: string | null = null
     try { saved = localStorage.getItem("portfolio-theme") } catch {}
-    const isDark = saved === "dark"
+    const isDark = saved !== "light"
     setDark(isDark)
-    document.documentElement.dataset.theme = isDark ? "dark" : "light"
+    applyTheme(isDark)
   }, [])
   useEffect(() => { setMenuOpen(false) }, [pathname])
   useEffect(() => {
@@ -44,7 +49,7 @@ export function Navigation() {
   function toggleTheme() {
     const next = !dark
     setDark(next)
-    document.documentElement.dataset.theme = next ? "dark" : "light"
+    applyTheme(next)
     try { localStorage.setItem("portfolio-theme", next ? "dark" : "light") } catch {}
   }
   return <header className="site-header">
