@@ -1,12 +1,6 @@
 import type { MetadataRoute } from "next"
-
+import { portfolio } from "@/data/portfolio"
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: "https://vikhyat-agrawal.vercel.app",
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-  ]
+  const paths = ["", "/about", "/projects", "/experience", "/credentials", "/contact", "/resume", ...portfolio.projects.map(p => "/projects/" + p.slug)]
+  return paths.map(path => ({ url: portfolio.site + path }))
 }

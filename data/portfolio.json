@@ -1,0 +1,542 @@
+{
+  "name": "Vikhyat Agrawal",
+  "title": "Full-Stack Developer & AI Application Developer",
+  "location": "Jaipur, Rajasthan, India",
+  "email": "vikhyatagrawaleng@gmail.com",
+  "site": "https://its-vikhyat.vercel.app",
+  "github": "https://github.com/Vikhyat-agrawal",
+  "linkedin": "https://www.linkedin.com/in/vikhyat-agrawal",
+  "leetcode": "https://leetcode.com/u/vikhyat_agrawal/",
+  "description": "I build reliable full-stack applications and practical AI-powered systems, combining software engineering fundamentals with modern web technologies and intelligent information retrieval.",
+  "education": {
+    "degree": "B.Tech Computer Science and Engineering (Artificial Intelligence)",
+    "shortDegree": "B.Tech CSE (AI)",
+    "college": "Poornima College of Engineering",
+    "location": "Jaipur",
+    "period": "2023–2027",
+    "cgpa": "8.32/10"
+  },
+  "experience": [
+    {
+      "company": "Divine Stone Gallery",
+      "role": "Full Stack Web Development Intern",
+      "period": "August 2026 – Present",
+      "workplace": "Remote",
+      "url": "https://divinestonegallery.com/",
+      "contributions": [
+        "Collaborate on a customer-facing e-commerce platform using React.js and Next.js.",
+        "Develop reusable components and integrate REST APIs across responsive interfaces.",
+        "Contribute to performance optimization and responsive design. The platform supports 100+ simultaneous users according to my résumé."
+      ]
+    },
+    {
+      "company": "Celebal Technologies",
+      "role": "Data Science Intern",
+      "period": "May 2026 – July 2026",
+      "workplace": "Remote",
+      "contributions": [
+        "Developed a visual product recommendation system using ResNet50 image features and K-Nearest Neighbors similarity search.",
+        "Applied Python, SQL, TensorFlow and machine learning to data science workflows.",
+        "Built DriveWise, a metadata-aware automotive RAG assistant, during the internship journey."
+      ]
+    },
+    {
+      "company": "SouthFuego Pvt. Ltd.",
+      "role": "Full Stack Web Development Intern",
+      "period": "January 2025 – February 2025",
+      "workplace": "Onsite",
+      "contributions": [
+        "Developed full-stack applications using the MERN stack.",
+        "Delivered 15+ responsive React modules for TravelMate during a 45-day internship.",
+        "Worked on responsive interfaces and application features for collaborative travel planning."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming languages",
+      "items": [
+        "C++",
+        "C",
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "items": [
+        "React.js",
+        "Next.js",
+        "Vite",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Backend",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "Socket.IO",
+        "JWT",
+        "NextAuth"
+      ]
+    },
+    {
+      "name": "Databases",
+      "items": [
+        "MongoDB",
+        "PostgreSQL",
+        "MySQL",
+        "Supabase"
+      ]
+    },
+    {
+      "name": "AI & data science",
+      "items": [
+        "Machine Learning",
+        "Generative AI",
+        "RAG",
+        "NLP",
+        "TensorFlow",
+        "ResNet50",
+        "KNN",
+        "TF-IDF",
+        "Streamlit"
+      ]
+    },
+    {
+      "name": "Computer science",
+      "items": [
+        "Data Structures",
+        "Algorithms",
+        "OOP",
+        "Design patterns",
+        "Debugging"
+      ]
+    },
+    {
+      "name": "Developer tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "Docker",
+        "Vercel",
+        "SDLC",
+        "Code reviews"
+      ]
+    }
+  ],
+  "credentials": [
+    "NPTEL — Programming, Data Structures and Algorithms Using Python",
+    "NPTEL — Problem Solving Through Programming in C"
+  ],
+  "hackathons": [
+    "Hack the League 2024",
+    "Hackloop 2025"
+  ],
+  "projects": [
+    {
+      "slug": "tasknotes",
+      "title": "TaskNotes",
+      "category": "Full-Stack Development",
+      "summary": "A collaborative productivity platform for personal notebooks, project workspaces and team task management.",
+      "stack": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Docker"
+      ],
+      "repo": "https://github.com/Vikhyat-agrawal/TaskNotes",
+      "demo": "https://task-notes-rose.vercel.app/",
+      "image": "/images/tasknotes.webp",
+      "imageAlt": "TaskNotes sign-in screen",
+      "visual": [
+        "Workspace",
+        "Express API",
+        "MongoDB"
+      ],
+      "problem": "Personal task lists become difficult to manage when work spans multiple projects and teammates need clear ownership.",
+      "solution": "TaskNotes brings personal notes and shared project workspaces together, with task organization, assignments and role-aware access backed by persistent storage.",
+      "features": [
+        "Account authentication and protected workspace access",
+        "Task creation, categories, priorities, search and archiving",
+        "Collaborative projects, member assignments and role-based access",
+        "Responsive PWA support, documented API and Docker-based local database setup"
+      ],
+      "architecture": [
+        {
+          "label": "React + Vite",
+          "detail": "The responsive client presents notebooks, tasks and project workspaces."
+        },
+        {
+          "label": "Express API",
+          "detail": "Node.js routes handle requests, JWT authentication and project permissions."
+        },
+        {
+          "label": "MongoDB",
+          "detail": "Persistent documents store accounts, tasks and project data."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Permission checks at the API",
+          "body": "Role-based access keeps project actions tied to membership and permissions, with the server responsible for enforcement."
+        },
+        {
+          "title": "Repeatable local setup",
+          "body": "Docker provides a consistent MongoDB setup alongside the documented API and tests."
+        }
+      ],
+      "limitations": [
+        "Live availability depends on the hosted API and database configuration.",
+        "The public deployment has not been independently load-tested for this portfolio."
+      ]
+    },
+    {
+      "slug": "travelmate",
+      "title": "TravelMate",
+      "category": "Real-Time Applications · Web3",
+      "summary": "A travel community platform for connecting in groups, voting and planning trips together in real time.",
+      "stack": [
+        "React.js",
+        "MongoDB",
+        "Socket.IO",
+        "NextAuth",
+        "ethers.js"
+      ],
+      "demo": "https://travel-mate-sepia.vercel.app/",
+      "image": "/images/travelmate.webp",
+      "imageAlt": "TravelMate application screenshot",
+      "visual": [
+        "Travel groups",
+        "Socket.IO",
+        "MongoDB"
+      ],
+      "problem": "Travelers coordinating a shared trip need a place to discuss options and agree on plans as the conversation develops.",
+      "solution": "TravelMate combines community groups, voting and collaborative trip planning with real-time communication and Google authentication.",
+      "features": [
+        "Community groups and collaborative trip planning",
+        "Real-time messaging through Socket.IO",
+        "Group voting and Google authentication through NextAuth",
+        "Blockchain integration through ethers.js"
+      ],
+      "architecture": [
+        {
+          "label": "React interface",
+          "detail": "Travelers browse groups, discussions and trip decisions."
+        },
+        {
+          "label": "Real-time layer",
+          "detail": "Socket.IO carries live communication while NextAuth handles sign-in."
+        },
+        {
+          "label": "Data + integration",
+          "detail": "MongoDB stores application data and ethers.js provides blockchain integration."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Live group communication",
+          "body": "A socket-based channel supports conversation updates while users collaborate."
+        },
+        {
+          "title": "Shared identity",
+          "body": "Google sign-in through NextAuth provides a consistent entry point for community features."
+        }
+      ],
+      "limitations": [
+        "The résumé describes a design for 100+ users and support for 50+ concurrent users. These figures have not been independently benchmarked.",
+        "A public source repository was not provided."
+      ]
+    },
+    {
+      "slug": "drivewise",
+      "title": "DriveWise",
+      "category": "Generative AI · Information Retrieval",
+      "summary": "A metadata-aware automotive RAG assistant that answers questions using Hyundai brochure content and source attribution.",
+      "stack": [
+        "Python",
+        "Streamlit",
+        "NLP",
+        "RAG",
+        "TF-IDF"
+      ],
+      "repo": "https://github.com/Vikhyat-agrawal/DriveWise-Metadata-Aware-Automotive-RAG-Assistant",
+      "visual": [
+        "Brochures",
+        "Filtered retrieval",
+        "Source-backed answer"
+      ],
+      "problem": "Automotive brochures contain model-specific details that are easy to mix up when comparing vehicles or answering questions.",
+      "solution": "DriveWise ingests brochures for 13 Hyundai models and uses section-aware chunks, metadata filtering and lightweight retrieval to surface relevant evidence.",
+      "features": [
+        "Document ingestion and section-aware chunking",
+        "Metadata filtering and TF-IDF retrieval",
+        "Lightweight reranking and source-backed responses",
+        "Faithfulness and relevance indicators in a Streamlit interface"
+      ],
+      "architecture": [
+        {
+          "label": "Ingest brochures",
+          "detail": "Process brochure text and retain vehicle and section metadata."
+        },
+        {
+          "label": "Retrieve + rerank",
+          "detail": "Filter candidates by metadata, score with TF-IDF and apply lightweight reranking."
+        },
+        {
+          "label": "Answer with sources",
+          "detail": "Present the selected evidence and response in Streamlit with relevance and faithfulness indicators."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Section-aware chunks",
+          "body": "Keeping section and model context with each chunk helps separate similar specifications across vehicles."
+        },
+        {
+          "title": "Lightweight retrieval",
+          "body": "TF-IDF provides an interpretable lexical retrieval baseline without requiring a hosted vector database."
+        }
+      ],
+      "limitations": [
+        "The dataset covers 13 Hyundai models and answers depend on the available brochures.",
+        "Indicator values are heuristics and do not establish independently measured accuracy.",
+        "No public live deployment is listed."
+      ]
+    },
+    {
+      "slug": "fintrack-pro",
+      "title": "FinTrack Pro",
+      "category": "Frontend Development · PWA",
+      "summary": "A personal finance workspace for tracking transactions, budgets and recurring expenses, with reports and offline app-shell support.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Chart.js",
+        "Browser Storage",
+        "PWA"
+      ],
+      "repo": "https://github.com/Vikhyat-agrawal/FineTrackPro",
+      "demo": "https://fine-track-pro-ebon.vercel.app/",
+      "image": "/images/fintrack-dashboard.webp",
+      "imageAlt": "FinTrack Pro light dashboard from project documentation",
+      "extraImage": "/images/fintrack-reports.webp",
+      "visual": [
+        "Transactions",
+        "Browser storage",
+        "Reports"
+      ],
+      "problem": "Personal budgeting tools can be cumbersome for reviewing everyday spending and recurring costs in one place.",
+      "solution": "FinTrack Pro offers a browser-based dashboard for managing transactions, budgets and recurring expenses, with monthly reports and CSV export.",
+      "features": [
+        "Transaction, budget and recurring expense tracking",
+        "Monthly reports and Chart.js visualizations",
+        "CSV export and light and dark themes",
+        "PWA app-shell caching for offline access"
+      ],
+      "architecture": [
+        {
+          "label": "Browser interface",
+          "detail": "HTML, CSS and JavaScript render finance views and capture transaction input."
+        },
+        {
+          "label": "Local persistence",
+          "detail": "Browser storage retains financial data on the current device."
+        },
+        {
+          "label": "Reports + offline shell",
+          "detail": "Chart.js presents summaries while the service worker caches the application shell."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Local-first storage",
+          "body": "Browser storage keeps the app usable without an account or backend, while tying data to the current browser."
+        },
+        {
+          "title": "Offline shell",
+          "body": "PWA caching supports loading the interface offline after the app has been visited."
+        }
+      ],
+      "limitations": [
+        "Data is stored in the current browser and is not automatically synchronized across devices.",
+        "Clearing browser storage can remove saved records."
+      ]
+    },
+    {
+      "slug": "document-question-answering",
+      "title": "Document Question Answering System",
+      "category": "AI · Information Retrieval",
+      "summary": "An offline PDF question-answering pipeline that retrieves relevant academic passages and grounds responses in document context.",
+      "stack": [
+        "Python",
+        "PDF Processing",
+        "TF-IDF",
+        "RAG"
+      ],
+      "repo": "https://github.com/Vikhyat-agrawal/Document-Question-Answering-System-RAG-",
+      "visual": [
+        "PDF documents",
+        "TF-IDF index",
+        "Grounded answer"
+      ],
+      "problem": "Finding evidence across long academic PDFs takes time, especially when a question uses different wording from the source.",
+      "solution": "The pipeline extracts PDF text, splits it into overlapping passages, builds a local TF-IDF index and retrieves relevant context for a question.",
+      "features": [
+        "PDF text extraction and processing",
+        "Overlapping text chunks for retrieval",
+        "Local TF-IDF indexing and passage ranking",
+        "Context-grounded answer generation workflow"
+      ],
+      "architecture": [
+        {
+          "label": "PDF ingestion",
+          "detail": "Extract text from PDF files using a local Python processing pipeline."
+        },
+        {
+          "label": "Local index",
+          "detail": "Split text into overlapping chunks and build a TF-IDF representation."
+        },
+        {
+          "label": "Question retrieval",
+          "detail": "Rank passages against the question and use the retrieved context to form an answer."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Overlapping passages",
+          "body": "Overlap preserves context at chunk boundaries during retrieval."
+        },
+        {
+          "title": "Offline retrieval",
+          "body": "A local lexical index avoids reliance on a hosted retrieval service."
+        }
+      ],
+      "limitations": [
+        "Retrieval quality depends on the PDF text layer and the wording of the question.",
+        "Scanned PDFs may require OCR before text extraction."
+      ]
+    },
+    {
+      "slug": "ai-research-assistant",
+      "title": "AI Research Assistant",
+      "category": "AI Application Development",
+      "summary": "A research workspace interface exploring topic entry, paper sections, citation tools and research-gap workflows.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript"
+      ],
+      "repo": "https://github.com/Vikhyat-agrawal/AI-Research-Assistant-",
+      "demo": "https://ai-research-assistant-tau.vercel.app/",
+      "visual": [
+        "Research topic",
+        "Workspace",
+        "Research tools"
+      ],
+      "problem": "Researchers need a clear workspace to organize topics, draft sections and explore supporting research tasks.",
+      "solution": "The application prototypes a research-oriented interface with topic inputs, an editable paper workspace and navigation to research tools.",
+      "features": [
+        "Research topic entry and dashboard navigation",
+        "Paper section editing interface",
+        "Dedicated views for gap detection, citations and concept exploration",
+        "Responsive workspace presentation"
+      ],
+      "architecture": [
+        {
+          "label": "App Router pages",
+          "detail": "Next.js pages organize the landing page, dashboard and research tool views."
+        },
+        {
+          "label": "Client state",
+          "detail": "React state manages interactive text inputs and section editing controls."
+        },
+        {
+          "label": "Tool views",
+          "detail": "Separate interface routes present research workflows and navigation."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Modular research views",
+          "body": "Separate routes make the research tools easier to navigate and evolve independently."
+        },
+        {
+          "title": "Interface-first implementation",
+          "body": "The source establishes interaction patterns for the workspace. Several controls remain presentation prototypes."
+        }
+      ],
+      "limitations": [
+        "The inspected source does not establish a working model or research-service backend.",
+        "Some buttons are presentational and do not perform generation or external research."
+      ],
+      "image": "/images/ai-research-assistant.jpg",
+      "imageAlt": "AI Research Assistant public research dashboard"
+    },
+    {
+      "slug": "pulsedesk",
+      "title": "PulseDesk",
+      "category": "Frontend Development",
+      "summary": "A responsive productivity dashboard bringing priorities, project health, schedules and team signals into one view.",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Next.js"
+      ],
+      "repo": "https://github.com/Vikhyat-agrawal/Productivity-Dashboard",
+      "demo": "https://productivity-dashboard-lemon-xi.vercel.app/",
+      "visual": [
+        "Dashboard views",
+        "Project signals",
+        "Team overview"
+      ],
+      "problem": "A team needs a concise overview of priorities and project health without switching between multiple views.",
+      "solution": "PulseDesk organizes productivity information into a responsive dashboard with distinct sections for priorities, projects, schedules and team signals.",
+      "features": [
+        "Priority and project-health summaries",
+        "Schedule and team-signal views",
+        "Responsive dashboard layout",
+        "Typed React components with Next.js"
+      ],
+      "architecture": [
+        {
+          "label": "Next.js page",
+          "detail": "The dashboard page composes the main responsive view."
+        },
+        {
+          "label": "React components",
+          "detail": "Reusable sections render priorities, project health and scheduling information."
+        },
+        {
+          "label": "Typed data",
+          "detail": "TypeScript structures the dashboard data used by the interface."
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Composable dashboard sections",
+          "body": "Separating visual sections helps maintain consistent layout and makes individual views easier to change."
+        },
+        {
+          "title": "Responsive information hierarchy",
+          "body": "The layout keeps high-priority information prominent as available screen width changes."
+        }
+      ],
+      "limitations": [
+        "The inspected interface uses representative dashboard data; a live data integration was not verified."
+      ],
+      "image": "/images/pulsedesk.jpg",
+      "imageAlt": "PulseDesk productivity dashboard"
+    }
+  ]
+}
