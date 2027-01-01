@@ -171,6 +171,22 @@ svg { flex-shrink: 0; }
 .email-link { display: inline-block; color: var(--accent); font-weight: 650; font-size: clamp(1.05rem, 2vw, 1.5rem); overflow-wrap: anywhere; }
 .location { display: flex; align-items: center; gap: 6px; }
 .contact-resume { margin-top: 20px; }
+.contact-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.contact-form-panel { scroll-margin-top: 96px; }
+.contact-form { display: grid; gap: 16px; margin-top: 20px; }
+.form-field { display: grid; gap: 6px; }
+.form-field label { color: var(--ink); font-size: 14px; font-weight: 650; }
+.form-field input, .form-field textarea { width: 100%; min-width: 0; padding: 10px 12px; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 8px; }
+.form-field textarea { resize: vertical; }
+.form-field input:focus-visible, .form-field textarea:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.contact-form .button { justify-self: start; }
+.contact-form .button:disabled { opacity: .7; cursor: wait; }
+.trap-field { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.form-notice { font-size: 14px; }
+.form-notice:empty { display: none; }
+.form-notice.success { color: var(--accent); }
+.form-notice.error { color: #b43b36; }
+html[data-theme="dark"] .form-notice.error { color: #ffaaa4; }
 .back-link { margin-bottom: 20px; }
 .case-page > .project-links { margin-bottom: 22px; }
 .case-visual { margin-bottom: 36px; }
@@ -251,7 +267,7 @@ svg { flex-shrink: 0; }
   .highlights { padding-block: 15px; }
   .highlights > div { padding-left: 10px; }
   .highlights > div > span { font-size: 12px; line-height: 1.35; }
-  .project-grid, .skill-grid, .about-layout, .credentials-grid { grid-template-columns: minmax(0, 1fr); }
+  .project-grid, .skill-grid, .about-layout, .credentials-grid, .contact-layout { grid-template-columns: minmax(0, 1fr); }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 6px; margin-bottom: 17px; }
   .experience-row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding-block: 17px; }
   .contact-cta, .footer-inner { flex-direction: column; align-items: flex-start; }

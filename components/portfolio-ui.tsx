@@ -72,6 +72,6 @@ export function SkillGroups({ featured = false }: { featured?: boolean }) {
 export function ContactCTA() {
   return <section className="contact-cta"><div><p className="eyebrow"><span />Get in touch</p><h2>Let’s connect.</h2>
     <p>For internship opportunities, engineering conversations, or collaboration, I’d be glad to hear from you.</p></div>
-    <a className="button button-primary" href={"mailto:" + portfolio.email}><Mail size={18} />Email Vikhyat</a>
+    <Link className="button button-primary" href="/contact#message"><Mail size={18} />Contact Vikhyat</Link>
   </section>
 }

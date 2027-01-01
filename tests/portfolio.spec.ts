@@ -102,6 +102,16 @@ test("résumé and contact links work without sending mail", async ({ page, requ
   }
 })
 
+test("contact call to action opens the message form", async ({ page }) => {
+  await page.goto("/")
+  await page.getByRole("link", { name: "Contact Vikhyat" }).click()
+  await expect(page).toHaveURL(/\/contact#message$/)
+  await expect(page.getByRole("heading", { name: "Send a message" })).toBeVisible()
+  await expect(page.getByLabel("Name", { exact: true })).toBeVisible()
+  await expect(page.getByLabel("Email", { exact: true })).toBeVisible()
+  await expect(page.getByLabel("Message", { exact: true })).toBeVisible()
+})
+
 test("capture responsive pages for review", async ({ page }, testInfo) => {
   mkdirSync("test-results/screenshots", { recursive: true })
   await page.goto("/")

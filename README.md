@@ -76,9 +76,32 @@ pnpm audit:local
 
 The project links to the working TaskNotes deployment recorded in its repository. TravelMate usage figures are attributed to the supplied résumé and have not been independently benchmarked. AI Research Assistant is described as an interface prototype where source code does not establish a working research backend. No certificate verification links or telephone numbers are published.
 
+## Contact email
+
+The **Contact Vikhyat** and **Let’s connect** sections open the contact form at `/contact#message`. When SMTP is configured, the server sends messages to the portfolio email address. Replies go to the visitor’s email. Without SMTP settings, the form opens the visitor’s email app with a draft.
+
+Copy `.env.example` to `.env.local` and fill in the SMTP values supplied by your email provider. Set the same variables in your hosting environment for production.
+
+The local configuration has been prefilled for the portfolio’s Gmail address. Set `SMTP_PASS` privately in `.env.local` to an eligible Google app password. Google requires 2-Step Verification for app passwords and some accounts cannot create them. See [Google’s app-password guidance](https://support.google.com/mail/answer/185833) and [SMTP settings](https://support.google.com/mail/answer/7104828).
+
+| Variable | Purpose |
+| --- | --- |
+| `SMTP_HOST` | SMTP server hostname |
+| `SMTP_PORT` | Server port, commonly 587 for STARTTLS or 465 for implicit TLS |
+| `SMTP_SECURE` | Set to `true` for implicit TLS, or `false` for STARTTLS |
+| `SMTP_USER` | SMTP authentication username |
+| `SMTP_PASS` | SMTP password or provider-issued application password |
+| `SMTP_FROM` | Authorized sender email address, defaults to `SMTP_USER` |
+| `CONTACT_EMAIL` | Optional destination address, defaults to the portfolio email |
+| `CONTACT_TRUST_PROXY` | Set to `true` only behind a trusted proxy that overwrites forwarded addresses |
+
+Keep credentials server-side. Never prefix SMTP secrets with `NEXT_PUBLIC_` or commit `.env.local`. STARTTLS is required when implicit TLS is disabled. The form validates input, checks request origin, uses a honeypot and limits attempts per server instance. For a multi-instance deployment, add a shared rate limiter at the hosting or proxy layer.
+
+After building, run `pnpm test:smtp` to test the form against a local SMTP sink. This test sends no external email.
+
 ## Deployment
 
-The existing Vercel workflow can continue to use this repository. Select the Next.js preset, use `pnpm install --frozen-lockfile` for installation and `pnpm build` for the build command. No environment variables are required for the portfolio. Update the site URL in `data/portfolio.json` if the production domain changes so canonical URLs, structured data and the sitemap remain correct.
+The existing Vercel workflow can continue to use this repository. Select the Next.js preset, use `pnpm install --frozen-lockfile` for installation and `pnpm build` for the build command. SMTP variables are optional for the portfolio and required for direct form delivery. Update the site URL in `data/portfolio.json` if the production domain changes so canonical URLs, structured data and the sitemap remain correct.
 
 Deployment and pushing changes require the owner’s approval.
 
